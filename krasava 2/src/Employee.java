@@ -1,5 +1,3 @@
-// ...existing code...
-
 public class Employee {
     private String employeeId;
     private String firstName;
@@ -8,7 +6,7 @@ public class Employee {
     private String phoneNumber;
     private Department department;
     private Position position;
-    private String hireDate; // keep simple string for practicum
+    private String hireDate;
     private double salary;
     private WorkSchedule workSchedule;
     private boolean isActive;
@@ -28,8 +26,6 @@ public class Employee {
         this.workSchedule = workSchedule;
         this.isActive = isActive;
     }
-
-    // Methods with empty implementation as required by the task
     public void startWorkDay() {}
     public void endWorkDay() {}
     public void requestVacation() {}
@@ -65,3 +61,4 @@ public class Employee {
     public boolean isActive() { return isActive; }
 
 }
+
